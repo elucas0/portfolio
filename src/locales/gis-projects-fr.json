@@ -1,24 +1,45 @@
 {
+  "thesis": {
+    "title": "Mémoire de Master",
+    "description": "Titre : Évaluation de la robustesse de TerraMind face au décalage de domaine des capteurs pour le traitement embarqué sur la mission Φ-sat-2",
+    "status": "Terminé",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_Thesis.jpeg",
+    "link": "https://zenodo.org/records/23350441?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjBjZmE2NDgwLTIwNjgtNGIxYy1hMTQxLWZkZmE5YjQwMGQ5MCIsImRhdGEiOnt9LCJyYW5kb20iOiJiZWExNmE0NWY2MDI3YTVkNWIwODg3NmVmNWZjMzM4NyJ9.2hYXBCHMomsUfL-1UnPlLqLEelSiItm058I-HJj7xZyllURN8IEwkc44zI2d-1xUGUr9hIb8i2Vs5-cVdlVGqg"
+  },
+  "jetsonyolo": {
+    "title": "Détection de navires SAR avec Jetson YOLOv11n",
+    "description": "Implémentation de YOLOv11 nano pour la détection de navires dans des images SAR sur NVIDIA Jetson Nano comme proxy pour le edge computing orbital",
+    "status": "Terminé",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_Jetson.jpeg",
+    "link": "https://subsequent-ginger-94d.notion.site/AI-Edge-Computing-on-Satellites-for-Vessel-Segmentation-A-Feasibility-Study-on-Resource-Constrained-33c0928a8c28809ebf70ceb69ea40c13?source=copy_link"
+  },
   "bigearthnet": {
     "title": "Deep Learning distribué sur BigEarthNet",
     "description": "Mise à l'échelle de processus de deep learning appliqué au dataset BigEarthNet",
     "status": "En cours",
-    "image": "/assets/projects/gis/bigearthnet.png",
-    "link": ""
+    "image": "/assets/projects/gis/Gemini_Generated_Image_DL.jpeg",
+    "link": "https://github.com/elucas0/big-earth-net-scalable-dl"
   },
   "pysparkml": {
     "title": "Machine Learning distribué avec PySpark",
     "description": "Mise à l'échelle de processus de machine learning appliqué au dataset Fractal",
     "status": "Terminé",
-    "image": "/assets/projects/gis/pyspark.png",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_PySpark.jpeg",
     "link": "https://github.com/joshuaowm/big-data-project"
   },
   "landcover": {
-    "title": "Classification de la couverture terrestre à partir d'images de drones",
+    "title": "Classification de la couverture terrestre",
     "description": "Utilisation d'algorithmes de Machine Learning pour classifier les types de couverture terrestre à partir d'images haute résolution",
     "status": "Terminé",
-    "image": "/assets/projects/gis/landcover.png",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_UAV.jpeg",
     "link": "https://github.com/kshitijrajsharma/landcoverclassification"
+  },
+  "qgis": {
+    "title": "Modélisation de base de données de festival",
+    "description": "Modélisation d'une base de données de festival utilisant QGIS et des bases de données spatiales (PostgreSQL, PostGIS)",
+    "status": "Terminé",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_QGIS.jpeg",
+    "link": "https://subsequent-ginger-94d.notion.site/Spatial-Databases-Final-Project-1b20928a8c28806698a1f7ae3bbf7c24?pvs=4"
   },
   "excursion": {
     "title": "Excursion à l'EODC et à l'UBA",
@@ -41,13 +62,6 @@
     "image": "/assets/projects/gis/arcgis.png",
     "link": "https://arcg.is/1CCD0r0",
     "demo": "https://arcg.is/1CCD0r0"
-  },
-  "qgis": {
-    "title": "Modélisation de base de données de festival",
-    "description": "Modélisation d'une base de données de festival utilisant QGIS et des bases de données spatiales (PostgreSQL, PostGIS)",
-    "status": "Terminé",
-    "image": "/assets/projects/gis/qgis.png",
-    "link": "https://subsequent-ginger-94d.notion.site/Spatial-Databases-Final-Project-1b20928a8c28806698a1f7ae3bbf7c24?pvs=4"
   },
   "geosim": {
     "title": "Simulation spatiales",

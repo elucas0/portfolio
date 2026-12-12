@@ -1,6 +1,6 @@
 {
   "header": {
-    "description": "Bonjour ! I am a recent graduate of the Erasmus Mundus Joint Master in Digital Earth on the Geo-Data Science track, you can find more information about my work and projects in this portfolio. Feel free to contact me for any inquiries or collaborations!",
+    "description": "Welcome to my ePortfolio! I graduated from the MSc Copernicus in Digital Earth, passionate about onboard AI for satellites, I have developed several projects on this subject, including my Master's Thesis at the ESA Φ-lab available online. You can check out my projects, my background and contact me through this site.",
     "openCV": "Open CV",
     "openGithub": "Open GitHub profile",
     "openLinkedin": "Open LinkedIn profile",
@@ -31,7 +31,7 @@
     "thesis": "Master's thesis at ESA Φ-lab",
     "thesisSubtitle": "Onboard AI for Earth Observation satellites (2026)",
     "button": "Visit website",
-    "button2": "View manuscript"
+    "button2": "Read manuscript"
   },
   "projects": {
     "featuredProject": "Featured project",
@@ -41,6 +41,14 @@
     "webSubtitle": "Web applications and full-stack development projects I have worked on or contributed to.",
     "open": "Open link",
     "demo": "Open demo"
+  },
+  "skills": {
+    "languagesTitle": "Programming Languages",
+    "gisTitle": "GIS Technologies",
+    "otherTitle": "Other Skills",
+    "toolsTitle": "Tools & DevOps",
+    "frontendTitle": "Front-end Technologies",
+    "backendTitle": "Back-end Technologies"
   },
   "footer": {
     "copyright": "All rights reserved",

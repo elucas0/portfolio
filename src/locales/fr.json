@@ -1,6 +1,6 @@
 {
   "header": {
-    "description": "Hello ! Je suis actuellement étudiant à l'Université Bretagne Sud, dans le programme MSc Copernicus in Digital Earth et l'année prochaine je commencerai mon mémoire de master au ESA Φ-lab sur le sujet de l'IA embarquée pour les satellites d'Observation de la Terre. N'hésitez pas à explorer mon portfolio et à me contacter pour toute demande ou collaboration !",
+    "description": "Bienvenue sur mon ePortfolio ! Je suis diplômé du MSc Copernicus in Digital Earth, passionné par l'IA embarquée pour les satellites j'ai développé plusieurs projets sur ce sujet, dont ma Master's Thesis au ESA Φ-lab accessible en ligne. Vous pouvez consulter mes projets, mon parcours et me contacter via ce site.",
     "openCV": "Ouvrir le CV",
     "openGithub": "Ouvrir le profil GitHub",
     "openLinkedin": "Ouvrir le profil LinkedIn",
@@ -31,7 +31,7 @@
     "thesis": "Master's Thesis au ESA Φ-lab",
     "thesisSubtitle": "IA embarquée pour les satellites d'Observation de la Terre (2026)",
     "button": "Ouvrir le site",
-    "button2": "Lire la proposition"
+    "button2": "Lire le mémoire"
   },
   "projects": {
     "featuredProject": "Projet phare",
@@ -41,6 +41,14 @@
     "webSubtitle": "Mes projets d'applications web et de développement full-stack",
     "open": "Ouvrir le lien",
     "demo": "Ouvrir la démo"
+  },
+  "skills": {
+    "languagesTitle": "Langages de programmation",
+    "gisTitle": "Technologies SIG",
+    "otherTitle": "Autres compétences",
+    "toolsTitle": "Outils & DevOps",
+    "frontendTitle": "Technologies Front-end",
+    "backendTitle": "Technologies Back-end"
   },
   "footer": {
     "copyright": "Tous droits réservés",

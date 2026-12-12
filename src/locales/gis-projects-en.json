@@ -1,38 +1,38 @@
 {
+  "thesis": {
+    "title": "Master's Thesis",
+    "description": "Title: Assessing the Robustness of TerraMind to Sensor Domain Gap for On-board Processing on the Φ-sat-2 Mission",
+    "status": "Completed",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_Thesis.jpeg",
+    "link": "https://zenodo.org/records/23350441?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjBjZmE2NDgwLTIwNjgtNGIxYy1hMTQxLWZkZmE5YjQwMGQ5MCIsImRhdGEiOnt9LCJyYW5kb20iOiJiZWExNmE0NWY2MDI3YTVkNWIwODg3NmVmNWZjMzM4NyJ9.2hYXBCHMomsUfL-1UnPlLqLEelSiItm058I-HJj7xZyllURN8IEwkc44zI2d-1xUGUr9hIb8i2Vs5-cVdlVGqg"
+  },
   "jetsonyolo": {
     "title": "Jetson YOLOv11n SAR Vessel Detection",
     "description": "Implementing YOLOv11 nano for vessel detection in SAR imagery on NVIDIA Jetson Nano as proxy for orbital edge computing",
     "status": "Completed",
-    "image": "/assets/projects/gis/000232.rf.78c9e45d58676a70415fc48a77beabe6.jpg",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_Jetson.jpeg",
     "link": "https://subsequent-ginger-94d.notion.site/AI-Edge-Computing-on-Satellites-for-Vessel-Segmentation-A-Feasibility-Study-on-Resource-Constrained-33c0928a8c28809ebf70ceb69ea40c13?source=copy_link"
   },
   "bigearthnet": {
     "title": "Distributed Deep Learning on BigEarthNet",
     "description": "Scaling deep learning training and pre-processing on AWS EMR cluster",
     "status": "Completed",
-    "image": "/assets/projects/gis/bigearthnet.png",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_DL.jpeg",
     "link": "https://github.com/elucas0/big-earth-net-scalable-dl"
   },
   "pysparkml": {
     "title": "Distributed Machine Learning with PySpark",
     "description": "Scaling machine learning workflows on the Fractal Lidar dataset using PySpark",
     "status": "Completed",
-    "image": "/assets/projects/gis/pyspark.png",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_PySpark.jpeg",
     "link": "https://github.com/joshuaowm/big-data-project"
   },
   "landcover": {
     "title": "Land Cover Classification from UAV Imagery",
     "description": "Using machine learning to classify land cover types from open high-resolution UAV imagery",
     "status": "Completed",
-    "image": "/assets/projects/gis/landcover.png",
+    "image": "/assets/projects/gis/Gemini_Generated_Image_UAV.jpeg",
     "link": "https://github.com/kshitijrajsharma/landcoverclassification"
-  },
-  "arcgis": {
-    "title": "Salzburg Tourist Attractions Network Analysis",
-    "description": "Network analysis of tourist attractions in Salzburg using ArcGIS Online",
-    "status": "Completed",
-    "image": "/assets/projects/gis/arcgis.png",
-    "demo": "https://arcg.is/1CCD0r0"
   },
   "qgis": {
     "title": "Festival database modeling",
@@ -40,6 +40,13 @@
     "status": "Completed",
     "image": "/assets/projects/gis/qgis.png",
     "link": "https://subsequent-ginger-94d.notion.site/Spatial-Databases-Final-Project-1b20928a8c28806698a1f7ae3bbf7c24?pvs=4"
+  },
+  "arcgis": {
+    "title": "Salzburg Tourist Attractions Network Analysis",
+    "description": "Network analysis of tourist attractions in Salzburg using ArcGIS Online",
+    "status": "Completed",
+    "image": "/assets/projects/gis/arcgis.png",
+    "demo": "https://arcg.is/1CCD0r0"
   },
   "geosim": {
     "title": "Spatial simulations",

@@ -18,15 +18,15 @@ import ProjectHighlight from "../components/ProjectHighlight.vue";
 import { computed } from "vue";
 
 const gisProjects = computed(() =>
-  Object.values(i18next.language === "fr-FR" ? gisProjectsFr : gisProjectsEn)
+  Object.values(i18next.language === "fr" ? gisProjectsFr : gisProjectsEn)
 );
 
 const webProjects = computed(() =>
-  Object.values(i18next.language === "fr-FR" ? webProjectsFr : webProjectsEn)
+  Object.values(i18next.language === "fr" ? webProjectsFr : webProjectsEn)
 );
 
 const highlightedProject = computed(() => {
-  const projects = i18next.language === "fr-FR" ? gisProjectsFr : gisProjectsEn;
+  const projects = i18next.language === "fr" ? gisProjectsFr : gisProjectsEn;
   return projects["jetsonyolo"] || Object.values(projects)[0];
 });
 </script>
@@ -65,14 +65,14 @@ const highlightedProject = computed(() => {
     </Card>
   </section>
 
-  <section id="timeline" class="w-full animate-fade-in-up">
+  <section id="timeline" class="w-full">
     <Timeline />
   </section>
 
-  <section id="skills" class="w-full animate-fade-in-up">
+  <section id="skills" class="w-full">
     <Skills />
   </section>
-  <section class="w-full animate-fade-in-up">
+  <section class="w-full">
     <Footer />
   </section>
   <ScrollTop />

@@ -51,7 +51,7 @@ const showNavigators = computed(() => {
 
 const dialog = useDialog();
 
-const openDialog = (project: Project) => {
+const openDialog = (project: Project, showImage = false) => {
   dialog.open(ProjectDialog, {
     props: {
       header: project.title,
@@ -70,6 +70,9 @@ const openDialog = (project: Project) => {
     },
     data: {
       project,
+      showImage,
+      imageUrl:
+        showImage && project.image ? getImagePath(project.image) : undefined,
     },
   });
 };
@@ -97,10 +100,10 @@ const openDialog = (project: Project) => {
       >
         <template #item="project">
           <div
-            class="bg-white dark:bg-surface-900 border border-surface-200 dark:border-surface-700 rounded-xl sm:mx-2 p-4"
+            class="h-[26rem] flex flex-col bg-white dark:bg-surface-900 border border-surface-200 dark:border-surface-700 rounded-xl sm:mx-2 p-4"
           >
             <div v-if="project.data.image" class="mb-4">
-              <div class="relative mx-auto">
+              <div class="group relative mx-auto">
                 <div class="w-full h-48 overflow-hidden">
                   <img
                     :src="getImagePath(project.data.image)"
@@ -108,15 +111,21 @@ const openDialog = (project: Project) => {
                     class="w-full h-full object-cover rounded"
                   />
                 </div>
+                <Button
+                  icon="pi pi-expand"
+                  aria-label="Expand project image"
+                  class="absolute right-2 top-2 opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100"
+                  @click="openDialog(project.data, true)"
+                />
               </div>
             </div>
-            <div class="font-bold dark:text-white">
+            <div class="truncate font-bold dark:text-white">
               {{ project.data.title }}
             </div>
-            <div class="mb-4 font dark:text-white">
+            <div class="mb-4 line-clamp-3 font dark:text-white">
               {{ project.data.description }}
             </div>
-            <div class="flex gap-4 items-center">
+            <div class="mt-auto flex gap-4 items-center">
               <span v-if="project.data.link">
                 <Button
                   as="a"

@@ -1,18 +1,92 @@
-# Vue 3 + TypeScript + Vite
+# Copernicus Portfolio 🌍
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Personal portfolio built with **Vue 3**, **TypeScript**, **Vite**, and **PrimeVue** components.
 
-## Recommended IDE Setup
+## 📦 Tech Stack
 
-- [VS Code](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin).
+- **Frontend Framework**: Vue 3 (Composition API + `<script setup>`)
+- **Language**: TypeScript
+- **Build Tool**: Vite
+- **UI Library**: PrimeVue (Dialogs, Carousel, Menubar, Cards, Accordion, Tabs, etc.)
+- **Styling**: TailwindCSS
+- **Localization**: i18next (French / English bilingual)
+- **Icons**: PrimeIcons
 
-## Type Support For `.vue` Imports in TS
+## 🏗️ Project Structure
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin) to make the TypeScript language service aware of `.vue` types.
+```
+portfolio/
+├── public/
+│   ├── assets/
+│   │   ├── logo/          # Brand logos (earth-global.svg)
+│   │   ├── portrait.jpg   # Profile picture
+│   │   └── projects/      # Project screenshots
+├── src/
+│   ├── locales/           # i18next JSON files (fr-FR / en)
+│   ├── components/        # UI components (Header, Menubar, Timeline, Skills, ProjectsCarousel, etc.)
+│   ├── pages/
+│   │   └── Home.vue       # Main page routing all sections
+│   ├── App.vue            # Root component (layout wrapper)
+│   └── main.ts            # Vue entry point + i18next setup
+├── tailwind.config.js
+├── tsconfig.json
+└── vite.config.ts
+```
 
-If the standalone TypeScript plugin doesn't feel fast enough to you, Volar has also implemented a [Take Over Mode](https://github.com/johnsoncodehk/volar/discussions/471#discussioncomment-1361669) that is more performant. You can enable it by the following steps:
+## 🎯 Core Flow
 
-1. Disable the built-in TypeScript Extension
-   1. Run `Extensions: Show Built-in Extensions` from VSCode's command palette
-   2. Find `TypeScript and JavaScript Language Features`, right click and select `Disable (Workspace)`
-2. Reload the VSCode window by running `Developer: Reload Window` from the command palette.
+1. **Navigation**: `Menubar.vue` provides sticky navigation with scroll-to-section and theme toggle.
+2. **Hero**: `Header.vue` displays profile photo, bio, and quick links (CV, GitHub, LinkedIn, Email).
+3. **Featured Project**: `ProjectHighlight.vue` showcases one highlighted GIS project.
+4. **Projects**: Two `ProjectsCarousel.vue` sections (GIS & Web) render bilingual data from locale JSONs.
+5. **Timeline**: `Timeline.vue` displays education cards (IUT Vannes / Master Salzburg) with tags and links.
+6. **Skills**: `Skills.vue` uses PrimeVue Accordion to organize 6 skill categories with proficiency levels.
+7. **Footer**: `Footer.vue` provides copyright and social links.
+
+## 🌐 Bilingual Support
+
+The app switches content based on browser language (`fr-FR` / `en`). All project data, labels, and navigation are localized via i18next translations loaded from `src/locales/`.
+
+## 🚀 Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Development server
+npm run dev
+
+# Production build
+npm run build
+
+# Preview production build
+npm run preview
+```
+
+## 📁 Project Data Structure
+
+### GIS Projects (`gis-projects-en.json`)
+
+Each project contains:
+- `title`: Project name
+- `description`: Brief overview
+- `status`: "Completed" / "In Progress" / "Prototype"
+- `image`: Relative path to screenshot
+- `link`: Repository or documentation URL
+- `demo`: Optional live demo URL
+
+### Web Projects (`web-projects-en.json`)
+
+Same structure as GIS projects, featuring:
+- La Palme Verte (Next.js + Notion API)
+- Projet PNR (JavaFX ERP)
+- Weather App (Vue + OpenWeather API)
+- Punto (Multiplayer board game)
+
+## 👤 Author
+
+**Elouann Lucas** — GIS & AI Engineer specializing in remote sensing, deep learning on edge devices, and spatial data engineering.
+
+---
+
+Built with ❤️ using Vue 3 + TypeScript + PrimeVue

@@ -9,8 +9,7 @@ const skillCategories = ref([
   {
     id: "languages",
     value: "0",
-    titleFr: "Langages de programmation",
-    titleEn: "Programming Languages",
+    title: i18next.t("skills.languagesTitle"),
     skills: [
       { name: "JavaScript", level: 90 },
       { name: "Python", level: 90 },
@@ -21,8 +20,7 @@ const skillCategories = ref([
   {
     id: "gis",
     value: "1",
-    titleFr: "Technologies SIG",
-    titleEn: "GIS Technologies",
+    title: i18next.t("skills.gisTitle"),
     skills: [
       { name: "QGIS", level: 80 },
       { name: "ArcGIS Products", level: 60 },
@@ -33,8 +31,7 @@ const skillCategories = ref([
   {
     id: "other",
     value: "2",
-    titleFr: "Autres compétences",
-    titleEn: "Other Skills",
+    title: i18next.t("skills.otherTitle"),
     skills: [
       { name: "Machine Learning", level: 80 },
       { name: "Deep Learning", level: 80 },
@@ -45,8 +42,7 @@ const skillCategories = ref([
   {
     id: "tools",
     value: "3",
-    titleFr: "Outils & DevOps",
-    titleEn: "Tools & DevOps",
+    title: i18next.t("skills.toolsTitle"),
     skills: [
       { name: "Git", level: 95 },
       { name: "Docker", level: 85 },
@@ -57,8 +53,7 @@ const skillCategories = ref([
   {
     id: "frontend",
     value: "4",
-    titleFr: "Technologies Front-end",
-    titleEn: "Front-end Technologies",
+    title: i18next.t("skills.frontendTitle"),
     skills: [
       { name: "React", level: 90 },
       { name: "TailwindCSS", level: 90 },
@@ -69,8 +64,7 @@ const skillCategories = ref([
   {
     id: "backend",
     value: "5",
-    titleFr: "Technologies Back-end",
-    titleEn: "Back-end Technologies",
+    title: i18next.t("skills.backendTitle"),
     skills: [
       { name: "Node.js", level: 90 },
       { name: "Express", level: 70 },
@@ -79,9 +73,6 @@ const skillCategories = ref([
   },
 ]);
 
-const getTitle = (category: any): string => {
-  return i18next.language === "fr-FR" ? category.titleFr : category.titleEn;
-};
 </script>
 
 <template>
@@ -92,7 +83,7 @@ const getTitle = (category: any): string => {
       :value="category.value"
     >
       <AccordionHeader
-        >{{ getTitle(category) }}
+        >{{ category.title }}
       </AccordionHeader>
       <AccordionContent>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:mx-2 py-4">

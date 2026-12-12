@@ -120,6 +120,7 @@ import i18next from "i18next";
                 <Tag value="ViT" severity="primary" />
                 <Tag value="GeoFM" severity="primary" />
                 <Tag value="Domain gap" severity="primary" />
+                <Tag value="Knowledge distillation" severity="primary" />
               </div>
 
               <Divider />
